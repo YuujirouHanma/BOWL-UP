@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-tropical-sun: #F59E0B;
+  --color-tropical-heat: #F97316;
+  --color-fresh-green: #22C55E;
+}
+
+/* Custom continuous ticker scroll animation */
+@keyframes ticker-slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker-marquee {
+  display: inline-flex;
+  animation: ticker-slide 30s linear infinite;
+  white-space: nowrap;
+}
+
+.animate-ticker-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Brutalist and Bold Typography utility borders and shadows */
+.brutalist-border {
+  border: 3px solid #1A1A1A;
+}
+
+.brutalist-shadow {
+  box-shadow: 4px 4px 0px 0px #1A1A1A;
+}
+
+.brutalist-shadow-orange {
+  box-shadow: 4px 4px 0px 0px #EA580C;
+}
+
+.brutalist-shadow-green {
+  box-shadow: 4px 4px 0px 0px #16A34A;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom tropical heat scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFBEB;
+}
+::-webkit-scrollbar-thumb {
+  background: #f97316;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
+

@@ -1,0 +1,10 @@
+{
+  "name": "BOWL UP!",
+  "description": "Model bisnis F&B berbasis data & AI Recommender presisi tinggi olahan ayam bernutrisi untuk mahasiswa aktif.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
